@@ -1,1 +1,1 @@
-Welcome to the quartz wiki!
+Welcome to the quartz wiki! Use the sidebar to navigate through pages.
