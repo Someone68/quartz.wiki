@@ -88,4 +88,4 @@ Each item is treated as a `string` type.
 
 ## Example
 
-See the [example shortcut](example.md) for a step-by-step guide on creating your first shortcut.
+See the [example shortcut](https://github.com/Someone68/quartz/wiki/Example:-Create-your-first-shortcut) for a step-by-step guide on creating your first shortcut.
